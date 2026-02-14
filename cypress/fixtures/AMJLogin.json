@@ -1,0 +1,74 @@
+[
+  {
+    "description": "Should successfully login with valid email and password",
+    "email": "imp.sec.maal@rktechs.io",
+    "message": "Please login with your password",
+    "password": "rktechs@1432",
+    "errmessage2": "",
+    "expected": "Individual Member Portal"
+  },
+  {
+    "description": "Should show error message when email field is empty",
+    "email": "",
+    "message": "Please provide an email or member ID",
+    "password": "",
+    "errmessage2": "",
+    "expected": ""
+  },
+  {
+    "description": "Should show error for invalid email format",
+    "email": "abc",
+    "message": "Invalid email or member ID",
+    "password": "",
+    "errmessage2": "",
+    "expected": ""
+  },
+  {
+    "description": "Should show error when a non-existent email is entered",
+    "email": "xyz@gmail.com",
+    "message": "Email or member ID not found",
+    "password": "",
+    "errmessage2": "",
+    "expected": ""
+  },
+  {
+    "description": "Should show error message when password field is empty",
+    "email": "imp.sec.maal@rktechs.io",
+    "message": "Please login with your password",
+    "password": "",
+    "errmessage2": "please Enter password",
+    "expected": ""
+  },
+  {
+    "description": "Should show error message for incorrect password",
+    "email": "imp.sec.maal@rktechs.io",
+    "message": "Please login with your password",
+    "password": "test",
+    "errmessage2": "Invalid email or password",
+    "expected": ""
+  },
+  {
+    "description": "Should clear password input on page reload",
+    "email": "imp.sec.maal@rktechs.io",
+    "message": "Please login with your password",
+    "password": "rktechs@1432",
+    "errmessage2": "",
+    "expected": "" 
+  },
+  {
+    "description": "Password input should mask characters (type=password)",
+    "email": "imp.sec.maal@rktechs.io",
+    "message": "Please login with your password",
+    "password": "rktechs@1432",
+    "errmessage2": "",
+    "expected": ""
+  },
+  {
+    "description": "Should allow login with case-insensitive email input",
+    "email": "ImP.sec.mAAl@rkteCHS.io",
+    "message": "Please login with your password",
+    "password": "rktechs@1432",
+    "errmessage2": "",
+    "expected": "Individual Member Portal"
+  }
+]

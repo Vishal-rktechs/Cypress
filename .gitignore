@@ -1,0 +1,5 @@
+# Cypress screenshots and snapshots
+screenshots/
+snapshots/
+cypress/screenshots/
+cypress/snapshots/
